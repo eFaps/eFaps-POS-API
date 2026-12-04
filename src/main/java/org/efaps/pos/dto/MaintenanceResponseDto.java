@@ -20,7 +20,7 @@ import java.util.List;
 
 import javax.annotation.processing.Generated;
 
-import com.fasterxml.jackson.databind.annotation.JsonDeserialize;
+import tools.jackson.databind.annotation.JsonDeserialize;
 
 @JsonDeserialize(builder = MaintenanceResponseDto.Builder.class)
 public class MaintenanceResponseDto
