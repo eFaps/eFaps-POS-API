@@ -32,14 +32,16 @@ public class OrderDto
 
     private final String shoutout;
 
+    private final Integer guests;
+
     public OrderDto(final Builder builder)
     {
         super(builder);
         this.payableOid = builder.payableOid;
         this.orderOptionKey = builder.orderOptionKey;
         this.shoutout = builder.shoutout;
+        this.guests = builder.guests;
     }
-
 
     public String getPayableOid()
     {
@@ -56,6 +58,11 @@ public class OrderDto
         return shoutout;
     }
 
+    public Integer getGuests()
+    {
+        return guests;
+    }
+
 
     @Override
     public String toString()
@@ -65,6 +72,7 @@ public class OrderDto
                         .append(", payableOid=").append(payableOid)
                         .append(", orderOptionKey=").append(orderOptionKey)
                         .append(", shoutout=").append(shoutout)
+                        .append(", guests=").append(guests)
                         .append("]").toString();
     }
 
@@ -84,6 +92,8 @@ public class OrderDto
 
         private String shoutout;
 
+        private Integer guests;
+
         public Builder withPayableOid(final String payableOid)
         {
             this.payableOid = payableOid;
@@ -99,6 +109,12 @@ public class OrderDto
         public Builder withShoutout(final String shoutout)
         {
             this.shoutout = shoutout;
+            return this;
+        }
+
+        public Builder withGuests(final Integer guests)
+        {
+            this.guests = guests;
             return this;
         }
 
